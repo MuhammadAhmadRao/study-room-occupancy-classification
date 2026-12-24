@@ -1,0 +1,54 @@
+{
+  "dataset": "https://doi.org/10.24432/C5P605",
+  "csv_sha256": "c090ee5c94b61762bfec9d22767864490b51030f98cca030f02822468db25d9c",
+  "versions": {
+    "Python": "3.12.13",
+    "pandas": "3.1.2",
+    "NumPy": "2.5.5",
+    "scikit-learn": "1.10.0",
+    "Matplotlib": "3.11.2",
+    "joblib": "1.6.0"
+  },
+  "seed": 42,
+  "features": [
+    "S1_Temp",
+    "S2_Temp",
+    "S3_Temp",
+    "S4_Temp",
+    "S1_Light",
+    "S2_Light",
+    "S3_Light",
+    "S4_Light",
+    "S1_Sound",
+    "S2_Sound",
+    "S3_Sound",
+    "S4_Sound",
+    "S5_CO2",
+    "S6_PIR",
+    "S7_PIR"
+  ],
+  "selected_model": "Gaussian Naive Bayes",
+  "selected_parameters": {
+    "KNN": {
+      "kneighborsclassifier__n_neighbors": 5
+    },
+    "Gaussian Naive Bayes": {
+      "gaussiannb__var_smoothing": 0.01
+    },
+    "Decision Tree": {
+      "max_depth": null
+    },
+    "Random Forest": {
+      "min_samples_leaf": 1
+    },
+    "SVM (RBF)": {
+      "svc__C": 1
+    }
+  },
+  "test_macro_labels": [
+    0,
+    2,
+    3
+  ],
+  "fitted_through": "2017-12-26 09:10:01"
+}

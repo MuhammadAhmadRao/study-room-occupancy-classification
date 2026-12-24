@@ -1,0 +1,16 @@
+Model,Setting,Validation macro-F1
+KNN,n_neighbors=5,0.8073436453761926
+KNN,n_neighbors=15,0.8017872228605138
+KNN,n_neighbors=31,0.7976377527484266
+Gaussian Naive Bayes,var_smoothing=1e-09,0.9820845777159284
+Gaussian Naive Bayes,var_smoothing=1e-05,0.9820845777159284
+Gaussian Naive Bayes,var_smoothing=0.01,0.9828960132475505
+Decision Tree,max_depth=4,0.7314915322015367
+Decision Tree,max_depth=8,0.742073046015161
+Decision Tree,max_depth=None,0.7641821367061794
+Random Forest,min_samples_leaf=1,0.8710188662614499
+Random Forest,min_samples_leaf=4,0.8611080007460428
+Random Forest,min_samples_leaf=10,0.8471302676983716
+SVM (RBF),C=0.3,0.9400166218319557
+SVM (RBF),C=1,0.9579792089961523
+SVM (RBF),C=10,0.9306283343941987

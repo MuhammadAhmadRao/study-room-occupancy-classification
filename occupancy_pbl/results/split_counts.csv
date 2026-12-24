@@ -1,0 +1,5 @@
+,0 people,1 person,2 people,3 people,Total
+Training,637,205,257,363,1462
+Validation,1997,254,398,130,2779
+December refit (includes training and validation),6477,459,655,493,8084
+January test,1751,0,93,201,2045
